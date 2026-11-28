@@ -1,0 +1,20 @@
+{
+  "name": "azure-gh-od-tempconv-func",
+  "version": "1.0.0",
+  "description": "Azure Function that converts Celsius to Fahrenheit",
+  "main": "dist/functions/*.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"dist/**/*.test.js\"",
+    "prestart": "npm run build",
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.17.1",
+    "azure-gh-od-tempconv-lib": "github:avishkarabhishek786/azure-gh-od-tempconv-lib#v1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
+  }
+}
